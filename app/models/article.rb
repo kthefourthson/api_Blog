@@ -1,6 +1,5 @@
 class Article < ApplicationRecord
   validates :title, presence: true
-  validates :content, prensence: true
-  
+  validates :content, presence: true
   belongs_to :author
 end
